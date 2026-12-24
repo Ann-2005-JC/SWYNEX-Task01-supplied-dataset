@@ -20,7 +20,9 @@ Columns: 5
 
 No external biological dataset was used. No real patient or clinical information was processed.
 
-Licence details were not included in the supplied materials. Redistribution permissions have not been independently established.
+No separate licence document or specific licence terms were provided in the supplied materials.
+
+SWYNEX Technologies explicitly confirmed that the supplied synthetic practice dataset, data dictionary, validation template and derived validation files may be uploaded to a public GitHub repository for educational practice purposes.
 
 ### 3\. Dataset Description
 
@@ -184,3 +186,5 @@ This is a simulated educational data-quality assessment project. It does not rep
 The dataset was supplied by SWYNEX Technologies for internship practice. No separate licence document or specific licence terms were provided in the supplied materials.
 
 SWYNEX Technologies explicitly confirmed that the supplied synthetic practice dataset, data dictionary, validation template and derived validation files may be uploaded to a public GitHub repository for educational practice purposes.
+
+&nbsp;
