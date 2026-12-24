@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"160 rows, 5 columns, 0 missing cells","160 rows, 5 columns, 0 missing cells; no problems detected",PASS,Colab output: Normal input check
+T02,Missing raw_count,Missing value flagged and not automatically filled,R2 flagged SAMPLE-0005; missing value remained NaN,PASS,Colab output: Missing value check; before and after count = 1
+T03,Negative raw_count,Negative count flagged,R5 flagged SAMPLE-0003 with raw_count = -5,PASS,Colab output: Negative count check
+T04,Empty input,No data rows reported without crashing,R1 reported no data rows; 0 rows,PASS,Colab output: Empty input check
